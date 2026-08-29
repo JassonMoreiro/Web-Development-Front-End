@@ -1,0 +1,294 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    color: #222;
+    min-height: 100vh;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    transition: all 0.2s ease;
+}
+
+button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ================================
+   CABEÇALHO
+================================ */
+
+.header {
+    background: #e3350d;
+    color: white;
+    padding: 45px 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.header-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.subtitle {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    opacity: 0.9;
+}
+
+.header h1 {
+    font-size: 52px;
+    margin-bottom: 10px;
+}
+
+.header p:last-child {
+    font-size: 17px;
+}
+
+/* ================================
+   CONTEÚDO PRINCIPAL
+================================ */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+/* ================================
+   PESQUISA
+================================ */
+
+.search-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.search-box {
+    width: 100%;
+    max-width: 700px;
+    display: flex;
+    gap: 10px;
+}
+
+#searchInput {
+    flex: 1;
+    padding: 15px 18px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    background: white;
+}
+
+#searchInput:focus {
+    border-color: #e3350d;
+}
+
+#searchButton {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #e3350d;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#searchButton:hover:not(:disabled) {
+    background: #c92e0c;
+    transform: translateY(-2px);
+}
+
+.clear-button {
+    border: none;
+    background: transparent;
+    color: #555;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.clear-button:hover:not(:disabled) {
+    color: #e3350d;
+}
+
+/* ================================
+   GRID DOS POKÉMON
+================================ */
+
+.pokemon-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* ================================
+   CARD DO POKÉMON
+================================ */
+
+.pokemon-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.pokemon-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.17);
+}
+
+.pokemon-number {
+    color: #888;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.pokemon-card img {
+    width: 170px;
+    height: 170px;
+    object-fit: contain;
+    transition: transform 0.25s;
+}
+
+.pokemon-card:hover img {
+    transform: scale(1.05);
+}
+
+.pokemon-card h2 {
+    margin: 10px 0;
+    font-size: 24px;
+    text-transform: capitalize;
+}
+
+.pokemon-info {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+.pokemon-type {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #eee;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.pokemon-experience {
+    margin-top: 12px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* ================================
+   BOTÃO CARREGAR MAIS
+================================ */
+
+.load-more-button {
+    display: block;
+    margin: 35px auto 10px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    background: #333;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.load-more-button:hover:not(:disabled) {
+    background: #111;
+    transform: translateY(-2px);
+}
+
+/* ================================
+   MENSAGENS
+================================ */
+
+.error-message {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px;
+    color: #c52d0b;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.loading-message {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-size: 18px;
+}
+
+footer {
+    margin-top: 50px;
+    padding: 25px 20px;
+    background: #222;
+    color: #bbb;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .header {
+        padding: 35px 20px;
+    }
+
+    .header h1 {
+        font-size: 38px;
+    }
+
+    .header p:last-child {
+        font-size: 15px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    #searchButton {
+        width: 100%;
+    }
+
+    .pokemon-container {
+        grid-template-columns: 1fr;
+    }
+
+    .pokemon-card img {
+        width: 150px;
+        height: 150px;
+    }
+}

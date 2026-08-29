@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PokéDex de Kanto</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-content">
+            <h1>PokéDex</h1>
+            <p>
+                Explore informações sobre os Pokémon
+            </p>
+        </div>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Digite o nome ou número do Pokémon"
+                    aria-label="Buscar Pokémon"
+                >
+
+                <button id="searchButton" type="button">
+                    Buscar
+                </button>
+            </div>
+
+            <button id="clearSearchButton" class="clear-button" type="button">
+                Mostrar todos
+            </button>
+        </section>
+
+        <section>
+            <div id="pokemonContainer" class="pokemon-container" aria-live="polite">
+            </div>
+        </section>
+
+        <button id="loadMoreButton" class="load-more-button" type="button">
+            Carregar mais Pokémon
+        </button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
