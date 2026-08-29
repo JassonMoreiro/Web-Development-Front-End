@@ -58,11 +58,3 @@ https://pokeapi.co/
 ## Observações
 
 O projeto foi desenvolvido com foco em boas práticas de organização do código, estrutura semântica e consumo dinâmico de dados, atendendo aos requisitos de uma aplicação front-end acadêmica.
-
-## Autor
-
-Jasson Moreiro
-
-## Licença
-
-Este projeto é de uso acadêmico e pode ser adaptado conforme necessidade do desenvolvimento. 
